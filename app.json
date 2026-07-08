@@ -1,0 +1,63 @@
+import { StyleSheet } from 'react-native';
+import COLORS from './colors';
+
+const GLOBAL = StyleSheet.create({
+
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: COLORS.background
+  },
+
+  titulo: {
+    fontSize: 30,
+    fontWeight: 'bold',
+    color: COLORS.primary,
+    marginBottom: 20
+  },
+
+  subtitulo: {
+    fontSize: 22,
+    fontWeight: 'bold',
+    color: COLORS.text,
+    marginVertical: 15
+  },
+
+  texto: {
+    fontSize: 17,
+    color: COLORS.gray
+  },
+
+  input: {
+    backgroundColor: COLORS.white,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: 12,
+    padding: 15,
+    marginBottom: 15
+  },
+
+  card: {
+    backgroundColor: COLORS.white,
+    borderRadius: 15,
+    padding: 18,
+    marginVertical: 8,
+    shadowColor: "#000",
+    shadowOpacity: 0.20,
+    shadowRadius: 6,
+    elevation: 5
+  },
+
+  pickerContainer: {
+    backgroundColor: COLORS.white,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: 12,
+    marginBottom: 15,
+    width: '100%'
+  }
+
+});
+
+export default GLOBAL;

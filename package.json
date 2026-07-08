@@ -1,0 +1,62 @@
+import React from 'react';
+
+import {
+  TextInput,
+  StyleSheet
+} from 'react-native';
+
+import COLORS from '../styles/colors';
+
+export default function CampoTexto({
+
+  placeholder,
+
+  value,
+
+  onChangeText,
+
+  keyboardType = 'default'
+
+}) {
+
+  return (
+
+    <TextInput
+
+      style={styles.input}
+
+      placeholder={placeholder}
+
+      value={value}
+
+      onChangeText={onChangeText}
+
+      keyboardType={keyboardType}
+
+    />
+
+  );
+
+}
+
+const styles = StyleSheet.create({
+
+  input:{
+
+    backgroundColor:COLORS.white,
+
+    borderWidth:1,
+
+    borderColor:COLORS.border,
+
+    borderRadius:12,
+
+    padding:15,
+
+    marginBottom:15,
+
+    fontSize:16
+
+  }
+
+});
